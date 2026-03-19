@@ -1,0 +1,10 @@
+{
+  "name": "prisma-test-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consumer app for Prisma Cloud private package resolution testing",
+  "main": "index.js",
+  "dependencies": {
+    "trialn8tpg1-prisma-test-lib": "1.0.0"
+  }
+}
